@@ -1,0 +1,17 @@
+Runtime chart saved to charts/runtime_comparison.png
+Benchmark results saved to /mnt/data/Courier-Delivery-Optimization/results/runtime_results.csv
+{'items': 10, 'merge_sort_ms': 0.013540666662000453, 'knapsack_ms': 0.06447033333264092, 'dijkstra_ms': 0.019733333336565313, 'nearest_neighbor_ms': 0.17790400000213444}
+{'items': 25, 'merge_sort_ms': 0.030809666659100305, 'knapsack_ms': 0.15615800000053545, 'dijkstra_ms': 0.07481900000054036, 'nearest_neighbor_ms': 1.6422303333314403}
+{'items': 50, 'merge_sort_ms': 0.06991199999599, 'knapsack_ms': 0.2953900000003766, 'dijkstra_ms': 0.13179100000589491, 'nearest_neighbor_ms': 6.2390190000058965}
+{'items': 100, 'merge_sort_ms': 0.16582533333557117, 'knapsack_ms': 0.6699883333330566, 'dijkstra_ms': 0.14210633333296604, 'nearest_neighbor_ms': 6.013036999992967}
+{'items': 200, 'merge_sort_ms': 0.38056733333746706, 'knapsack_ms': 1.1818766666683207, 'dijkstra_ms': 0.1334463333317141, 'nearest_neighbor_ms': 6.118915999995996}
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.

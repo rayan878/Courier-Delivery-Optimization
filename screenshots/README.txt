@@ -1,0 +1,1 @@
+Evidence folder: use the saved results/sample_run.txt and results/test_results.txt as output traces. For presentation screenshots, run `python main.py --show-dp` in a terminal and capture the console, then save the image in this folder.

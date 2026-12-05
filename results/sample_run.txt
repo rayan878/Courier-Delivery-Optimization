@@ -1,0 +1,45 @@
+
+================================================================
+             COURIER DELIVERY OPTIMIZATION
+================================================================
+Vehicle capacity: 15 kg
+
+1) PARCEL PRIORITY (earliest deadline, highest priority)
+  P103 | Kabir    | deadline 09:45 | priority 5 | 5 kg
+  P107 | Vihaan   | deadline 10:00 | priority 5 | 2 kg
+  P105 | Ishaan   | deadline 10:15 | priority 4 | 6 kg
+  P101 | Aarav    | deadline 10:30 | priority 5 | 4 kg
+  P102 | Diya     | deadline 11:00 | priority 4 | 3 kg
+  P108 | Anaya    | deadline 11:30 | priority 3 | 4 kg
+  P104 | Meera    | deadline 12:00 | priority 2 | 2 kg
+  P106 | Sara     | deadline 13:00 | priority 1 | 3 kg
+
+2) OPTIMAL PARCEL SELECTION (0/1 Knapsack)
+  P107 -> Vihaan (G) | 2 kg | value 65
+  P105 -> Ishaan (E) | 6 kg | value 120
+  P101 -> Aarav (A) | 4 kg | value 90
+  P102 -> Diya (B) | 3 kg | value 70
+  Total: 15/15 kg | combined value: 345
+
+3) SHORTEST PATH EXAMPLE
+  DEPOT -> G: DEPOT -> G (6 distance units)
+
+4) DELIVERY TOUR (nearest-neighbor, shortest-path legs)
+  DEPOT -> A -> B -> E -> G -> DEPOT
+  Total route distance: 21 distance units
+
+5) COMPONENT RUNTIME
+  Merge sort                       0.0172 ms
+  0/1 Knapsack DP                  0.0284 ms
+  Nearest-neighbor + Dijkstra      0.0881 ms
+================================================================
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
